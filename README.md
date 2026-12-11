@@ -1,8 +1,8 @@
 ## Hi! I´m Gabriel!
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=gabriel-horstmann&show_icons=true&theme=dark" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=gabriel-horstmann&layout=compact&theme=dark" height="170" />
+  <img src="https://github-readme-stats-vercel-theta-coral.vercel.app/api?username=gabriel-horstmann&show_icons=true&theme=dark" height="170" />
+  <img src="https://github-readme-stats-vercel-theta-coral.vercel.app/api/top-langs/?username=gabriel-horstmann&layout=compact&theme=dark" height="170" />
 </p>
 
 <div style="display: inline-block"><br>
