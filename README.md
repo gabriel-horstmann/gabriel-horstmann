@@ -1,7 +1,7 @@
 ## Hi! I´m Gabriel!
 
 <p align="left">
-  <img height="180cm" src="https://github-stats-extended.vercel.app/api?username=gabriel-horstmann&layout=compact&theme=dark&cache_seconds=18" />
+  <img height="180cm" src="https://github-stats-extended.vercel.app/api?username=gabriel-horstmann&layout=compact&theme=dark&cache_seconds=1" />
   <img height="180cm" src="https://github-readme-stats-vercel-theta-coral.vercel.app/api/top-langs/?username=gabriel-horstmann&layout=compact&theme=dark"/>
 </p>
 
